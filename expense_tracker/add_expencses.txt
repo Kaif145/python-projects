@@ -1,0 +1,5 @@
+Expances 
+title electric bill
+Amount 1600
+Catogory home bill
+data 22-10-2026
