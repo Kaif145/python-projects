@@ -1,21 +1,59 @@
 
-manus = ["Add Expense","View All Expenses","Show Total Spending","Search by Category","Exit"]
+menus = ["Add Expense","View All Expenses","Show Total Spending","Search by Category","Exit"]
 
 #print(len(manus))
-expense = []
+expenses = []
+
 def add_expense():
     title = input("Enter your Expenses title : ")
-    amount = input("Enter your amount   ")
+    amount = int(input("Enter your amount   "))
     catogory = input("Enter your cartogory  ")
     date = input("inter you date    ",)
-    expense.append({"title":title,"amount":amount,"catogory":catogory,"date":date})
-i = 0
-while(i<len(manus)):
-    print(f"{i+1}. {manus[i]}")
-    i+=1
+    expenses.append({"title":title,"amount":amount,"catogory":catogory,"date":date})
+    print("expenses added")
 
-option  = int(input("Enter your choice: "))
-if(option == 1):
-    add_expense()
-    print(expense[0])
+def total_bill():
+    total = 0
+    for bill in expenses:
+        total+= bill["amount"]
+    print("Total spending: ",total)
+
+def search_catogore(catogore):
+    for cato in expenses:
+        if(cato["catogory"] == catogore):
+            print(cato)
+
+while True:
+    print("\n===== PERSONAL EXPENSE TRACKER =====")
+
+    for i in range(len(menus)):
+        print(f"{i + 1}. {menus[i]}")
+
+    option = int(input("Enter your choice: "))
+
+    if option == 1:
+        add_expense()
+
+    elif option == 2:
+        if len(expenses) == 0:
+            print("No expenses found.")
+        else:
+            for expense in expenses:
+                print(expense)
+
+    elif option == 3:
+        total_bill()
+
+    elif option == 4:
+        catogore = input("Catogori : ")
+        search_catogore(catogore)
+
+    elif option == 5:
+        print("Thank you for using Expense Tracker!")
+        break
+
+    else:
+        print("Invalid choice. Please select 1-5.")
+
+ 
 
