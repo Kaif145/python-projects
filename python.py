@@ -60,19 +60,76 @@
 resturents = [
     {
         "id": 1,
-        "restaurant": "timeOut cafe",
+        "resturent": "timeOut cafe",
         "owner": "Akber Hussine",
         "location":"Islampur",
         "quantity":20
     },
     {
          "id": 2,
-        "restaurant": "hot cafe",
+        "resturent": "hot cafe",
         "owner": "iqbal Hussine",
         "location":"Islampur",
         "quantity":40
     },
 ]
 
-for name in resturents:
-    print(name["restaurant"])
+resturents.append({
+     "id": 3,
+            "resturent": "burger cafe",
+            "owner": " Hussine",
+            "location":"siliguri",
+            "quantity":40
+})
+
+total_oil = 0
+biggest_supplire = 0
+biggest_supplire_name = ""
+for res_info in resturents:
+    print(res_info)
+    total_oil+=res_info["quantity"]
+    if(biggest_supplire < res_info["quantity"]):
+        biggest_supplire = res_info["quantity"]
+        biggest_supplire_name = res_info["resturent"]
+
+print (total_oil)
+print(biggest_supplire_name," Total oil : ",biggest_supplire)
+
+resturents.append({
+    "id" : 4,
+    "resturent": "al cafe",
+    "owner": "not mention ",
+    "location":"purniya",
+    "quantity":50
+})
+print(resturents[3])
+# del resturents[0]
+# resturents.remove({ "id": 2,
+#         "restaurant": "hot cafe",
+#         "owner": "iqbal Hussine",
+#         "location":"Islampur",
+#         "quantity":40})
+# for name in resturents:
+#     if(name["id"] == 1):
+#         del name
+#     else:
+#         print(name["restaurant"])
+
+# for res in resturents:
+#     if(res["id"] == 2):
+#         res["restaurant"] = "maxi cafe"
+#     print(res["restaurant"])
+
+# sorted_resturents = sorted(resturents,key=lambda x: x["restaurant"])
+# total_number_res = 0
+# for res in sorted_resturents:
+#     print(res["restaurant"])
+#     total_number_res+=1
+# print(total_number_res)
+
+
+
+
+    
+    
+    

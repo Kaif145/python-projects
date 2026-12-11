@@ -118,3 +118,12 @@
 # print(max(marks))
 # print(sum(marks))
 # print(sum(marks) / len(marks))
+
+student = ["maxi","kaif","saif","tiku","badshah"]
+
+student.append("awais")
+student[1] = "jilani"
+student.pop(3)
+for stu in student:
+    print(stu)
+print("maxi" in student)

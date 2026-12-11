@@ -62,3 +62,42 @@
 # print(your_skills & friend_skills)
 # print(your_skills | friend_skills)
 
+
+student = {
+    "name": "maxi",
+    "age":19,
+    "course":"mca",
+    "city": "islampur",
+    "class": 12
+}
+student["class"] = 10
+student["phone"] = "9002519463"
+print(student["phone"])
+print(student["name"])
+print(student["course"])
+student.pop("phone")
+print(student)
+print(student.keys())
+print(student.values())
+
+if "name" in student:
+    print("here the data of the student")
+
+for key, value in student.items():
+    print(key, ":" ,value)
+
+# Task 3 — Remove and check
+# 1. Remove the city key.
+# 2. Check whether email exists.
+# 3. Print all remaining keys.
+
+product = {
+    "name": "Laptop",
+    "price": 45000,
+    "brand": "HP",
+    "stock": 10
+}
+
+for key, value in product.items():
+    print(key,value)
+    

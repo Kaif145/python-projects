@@ -51,12 +51,19 @@
 # else:
 #     print("odd number")
 
-a = int(input("a = "))
-# b = int(input("b = "))
-# c = int(input("c = "))
+# a = int(input("a = "))
+# # b = int(input("b = "))
+# # c = int(input("c = "))
 
-if(a % 7 == 0):
-    print("true")
-else:
-    print("False")
+# if(a % 7 == 0):
+#     print("true")
+# else:
+#     print("False")
+
+s = "anagram"
+t = "nagaram"
+olds = sorted(s)
+newt = sorted(t)
+print(newt,olds)
+
 
